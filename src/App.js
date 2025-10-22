@@ -76,7 +76,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1 className="title">👩‍💻 MERN Stack CRUD</h1>
+      <h1 className="title">MERN Stack CRUD</h1>
 
       <form onSubmit={handleSubmit} className="form">
         <input
